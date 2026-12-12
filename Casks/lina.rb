@@ -2,8 +2,7 @@ cask "lina" do
   version "2.1.1"
   sha256 "067b7f64691130afb34c6f8546161e33a52e377ccb0ca5dc61c784bfa58c4be9"
 
-  url "https://github.com/Titi257/lina/releases/download/v#{version}/Lina-#{version}.dmg",
-      verified: "github.com/Titi257/lina/"
+  url "https://github.com/Titi257/lina/releases/download/v#{version}/Lina-#{version}.dmg"
   name "Lina"
   desc "Native SIP softphone"
   homepage "https://lina-softphone.com/"
