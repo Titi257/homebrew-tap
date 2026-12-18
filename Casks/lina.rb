@@ -1,6 +1,6 @@
 cask "lina" do
-  version "2.3.6"
-  sha256 "1dff9a3be2fd1d620870574b60347abbbbd714e9203451fe2a0f59e83ca5241a"
+  version "2.3.7"
+  sha256 "5be3ac0aea9b9c3ba8a4f026970325e7973e352c7775167703aac7a4dd98957a"
 
   url "https://github.com/Titi257/lina/releases/download/v#{version}/Lina-#{version}.dmg"
   name "Lina"
